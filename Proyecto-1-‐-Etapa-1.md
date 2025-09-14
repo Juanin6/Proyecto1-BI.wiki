@@ -26,7 +26,7 @@ La gráfica evidencia que las opiniones analizadas se distribuyen de manera muy 
 
 **Juan Nicolas Suarez (Líder de proyecto y Líder de datos):** Fue el responsable de la gestión general del proyecto, encargado de establecer fechas para las reuniones y verificar que las tareas asignadas se cumplan. Se encargo del entendimiento, limpieza y análisis de los datos, también como de la implementación del modelo de regresión logística.
 
-**David Santiago Carrillo:** Se ocupó de garantizar la calidad de las tareas relacionadas con la construcción de modelos, verificando métricas y comparando resultados. Fue responsable de implementar el modelo LinearSVC. Además, supervisó que la selección final del modelo cumpliera con los objetivos y requisitos del negocio.
+**David Santiago Carrillo (Líder de Analítica):** Se ocupó de garantizar la calidad de las tareas relacionadas con la construcción de modelos, verificando métricas y comparando resultados. Fue responsable de implementar el modelo LinearSVC. Además, supervisó que la selección final del modelo cumpliera con los objetivos y requisitos del negocio.
 
 **Mauricio Martínez (Líder de negocio):** Tuvo la responsabilidad de alinear la solución analítica con la problemática planteada, asegurando que los resultados fueran comprensibles y útiles para la organización. Implementó el modelo KNN. Además, analizó cómo los resultados podían apoyar la toma de decisiones estratégicas.
 

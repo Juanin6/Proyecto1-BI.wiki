@@ -22,7 +22,7 @@ En términos estratégicos, este desempeño permite automatizar el análisis de 
 
 La gráfica evidencia que las opiniones analizadas se distribuyen de manera muy similar entre los ODS 1 (Fin de la pobreza), 3 (Salud y bienestar) y 4 (Educación de calidad). Esto indica que la ciudadanía percibe estos tres ámbitos como problemáticas igualmente relevantes. Para la organización, este hallazgo sugiere la necesidad de diseñar estrategias equilibradas que atiendan de forma paralela la reducción de la pobreza, el fortalecimiento del sistema de salud y la mejora en la calidad educativa, asegurando así una respuesta integral a las demandas sociales más recurrentes.
 
-## Trabajo en equipo
+# Trabajo en equipo
 
 **Juan Nicolas Suarez (Líder de proyecto y Líder de datos):** Fue el responsable de la gestión general del proyecto, encargado de establecer fechas para las reuniones y verificar que las tareas asignadas se cumplan. Se encargo del entendimiento, limpieza y análisis de los datos, también como de la implementación del modelo de regresión logística.
 

@@ -1,5 +1,7 @@
 # Video
 
+
+
 # Resultados
 
 ## Descripción de los Resultados Obtenidos
@@ -14,32 +16,32 @@
 weighted avg       0.97      0.97      0.97       489
 <img width="547" height="469" alt="image" src="https://github.com/user-attachments/assets/eab910c2-c61e-418d-be3f-abaf0d5e5791" />
 
+El modelo nuevo, al incluir nuevos prompt generados por la IA, se arroja la siguiente comparativa. La precisión de la clase 1 pasa de 96 a 97% y mantiene el recall en un 95%, lo cual indica una menor cantidad de falsos positivos en dicha clase. La precisión de la clase 3 se mantiene en 96% y recall disminuye de 98% a 97%, generando un leve aumento de falsos negativos en 3. Y por último la clase 4, 
+
+Los resultados obtenidos confirman la solidez y consistencia del modelo, ya que el reporte de clasificación se mantuvo estable incluso tras incorporar nuevos datos al conjunto de entrenamiento.
+
+## Muestra de la aplicación
+
+
+
 # Trabajo en equipo
 
-**Juan Nicolas Suarez (Líder de proyecto y Líder de datos):** Fue el responsable de la gestión general del proyecto, encargado de establecer fechas para las reuniones y verificar que las tareas asignadas se cumplan. Se encargo del entendimiento, limpieza y análisis de los datos, también como de la implementación del modelo de regresión logística.
+**Juan Nicolas Suarez (Líder de proyecto e ingeniero de datos):** Implementación de la API con FastAPI, configuración del reentrenamiento batch full retraining, dockerización del proyecto
 
-**David Santiago Carrillo (Líder de Analítica):** Se ocupó de garantizar la calidad de las tareas relacionadas con la construcción de modelos, verificando métricas y comparando resultados. Fue responsable de implementar el modelo LinearSVC. Además, supervisó que la selección final del modelo cumpliera con los objetivos y requisitos del negocio.
+**David Santiago Carrillo (Ingeniero de software responsable de desarrollar la aplicación final):** Desarrollo de la aplicación web, conexión con los endpoints y pruebas de usabilidad.
 
-**Mauricio Martínez (Líder de negocio):** Tuvo la responsabilidad de alinear la solución analítica con la problemática planteada, asegurando que los resultados fueran comprensibles y útiles para la organización. Implementó el modelo KNN. Además, analizó cómo los resultados podían apoyar la toma de decisiones estratégicas.
+**Mauricio Martínez (Ingeniero de software responsable del diseño de la aplicación y resultados):** Diseño de la aplicación, elección del modelo de reentrenamiento a utilizar y generación de resultados.
 
 ## Distribución de tiempo y puntos
 
-**Juan Nicolas Suarez:** 9 horas invertidas en el proyecto. 40% del trabajo. 40 puntos. Limpieza y entendimiento de los datos, modelo de Regresión Logística, coordinación general y gestión del repositorio.
+**Juan Nicolas Suarez:** 7 horas invertidas en el proyecto. 36% del trabajo. 36 puntos. 
 
-**David Santiago Carrillo:** 7 horas invertidas en el proyecto. 30% del trabajo. 30 puntos. Modelo LinearSVC, validación cruzada, análisis comparativo de métricas.
+**David Santiago Carrillo:** 6 horas invertidas en el proyecto. 32% del trabajo. 32 puntos. 
 
-**Mauricio Martínez Urbaneja** 7 horas invertidas en el proyecto. 30% del trabajo. 30 puntos. Modelo KNN, interpretación de resultados desde la perspectiva de negocio, redacción de aportes estratégicos.
+**Mauricio Martínez Urbaneja** 6 horas invertidas en el proyecto. 32% del trabajo. 32 puntos. 
 
-## Retos enfrentados
+## Impacto social
 
-**1. Desbalance de clases:** Uno de los retos fue la distribución desigual de las opiniones en las ODS, esto ya que ocasionaba que en algunos modelos se favoreciera a la clase mayoritaria. Se utilizó SMOTE para equilibrar las clases, y mejorar las métricas de F1-macro.
+El desarrollo de esta herramienta tiene un impacto social significativo, ya que permite automatizar el análisis de textos relacionados con los Objetivos de Desarrollo Sostenible. Al clasificar de forma rápida y precisa opiniones, comentarios o noticias sobre pobreza, salud y educación, la aplicación facilita la identificación de problemáticas prioritarias en las comunidades colombianas.
 
-**2. Selección de modelos y comparación:** La implementación de los distintos algoritmos (Regresión Logística, LinearSVC y KNN), implicó retos en definición de hiperparámetros y la interpretación de los resultados. Por ejemplo, en el KNN había sensibilidad a los parametros utilizados, por lo que se utilizó GridSearchCV, para encontrar la mejor configuración del algoritmo.
-
-**3. Preparación y limpieza de los datos:** El preprocesamiento de los textos también representó un reto, especialmente en el manejo de stopwords. Se realizaron pruebas con diferentes técnicas como TF-IDF, y se evidenció un mejor desempeño en los modelos lineales.
-
-**4. Interpretación de resultados para el negocio:** Otro desafío fue traducir los resultados técnicos en información comprensible y útil para el negocio. El equipo debió identificar qué palabras eran más representativas para asociar las opiniones con cada ODS, para generar recomendaciones alineadas con los objetivos del proyecto.
-
-## Uso de ChatGPT
-
-ChatGPT, se utilizó para la explicación de algunos conceptos técnicos como los de SMOTE, y generación de códigos como referencia para ayudar a la aplicación y optimización del modelos utilizados en el proyecto. Sin embargo, los líderes de cada área se encargaron de interpretar dichos datos y que pudieran ser manejados en el proyecto.
+Su uso potencial por entidades como el DNP, el UNFPA o alcaldías locales permitiría monitorear en tiempo real las percepciones ciudadanas y el progreso de los ODS, mejorando la toma de decisiones basada en evidencia. En el contexto colombiano, esta herramienta puede contribuir a reducir la brecha de información entre las regiones, promoviendo una gestión pública más ágil y sensible a las necesidades sociales.
